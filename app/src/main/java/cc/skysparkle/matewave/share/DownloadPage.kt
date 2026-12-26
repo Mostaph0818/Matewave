@@ -90,6 +90,16 @@ internal object DownloadPage {
             "Matewave yra Android programėlė: atidarykite šį puslapį Android telefone ar planšetėje.",
             "SHA-256 kontrolinė suma", "Pasidalinta iš netoliese esančio telefono per Wi-Fi.", "Taip pat", "Nemokama · be reklamų · atviras kodas"
         ),
+        "ar" to Texts(
+            "شطرنج للعب والتعلم وحل الألغاز", "تنزيل", "طريقة التثبيت",
+            "اضغط «تنزيل» وانتظر اكتمال الملف.",
+            "افتح الملف من الإشعار أو من مجلد التنزيلات.",
+            "إذا سأل أندرويد، اسمح بالتثبيت من هذا المتصفح ثم اضغط «تثبيت».",
+            "عندك Matewave بالفعل؟ التثبيت يحدّثه ويحفظ تقدمك.",
+            listOf("العب ضد الكمبيوتر، مع تحليل Stockfish", "آلاف الألغاز والدروس", "العب مع صديق قريب أو على Lichess"),
+            "Matewave تطبيق أندرويد: افتح هذه الصفحة على هاتف أو لوحي أندرويد.",
+            "بصمة SHA-256", "تمت مشاركته من هاتف قريب عبر الواي فاي.", "متوفر أيضًا على", "مجاني · بلا إعلانات · مفتوح المصدر"
+        ),
         "zh" to Texts(
             "下棋、学习、解谜的国际象棋应用", "下载", "安装步骤",
             "点击“下载”，等待文件下载完成。",
@@ -131,7 +141,7 @@ internal object DownloadPage {
         val checksum = if (sha256 == null) "" else
             "<details><summary>${esc(t.checksum)}</summary><code>${esc(sha256)}</code></details>"
         return """<!doctype html>
-<html lang="$lang"><head><meta charset="utf-8">
+<html lang="$lang" dir="${if (lang == "ar") "rtl" else "ltr"}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0A0A0B">
 <title>${esc(appName)}</title>
